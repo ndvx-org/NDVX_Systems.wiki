@@ -1,5 +1,5 @@
 # NDVX Systems repository wiki
-**Welcome to the NDVX_Systems repository wiki!**
+**Welcome to the NDVX Systems repository wiki!**
 
 Content:
 * Here
